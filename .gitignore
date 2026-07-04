@@ -1,0 +1,25 @@
+# Build outputs
+*.o
+*.elf
+*.bin
+*.fwpkg
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Logs
+*.log
